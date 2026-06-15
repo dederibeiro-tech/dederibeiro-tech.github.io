@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login • Futevôlei Social</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <link rel="stylesheet" href="styles/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+  <header style="text-align:center;margin-bottom:2rem;">
+    <h1 class="logo-site">🏖️ Futevôlei Social</h1>
+    <p>Conecte-se com atletas, marque partidas e compartilhe jogadas.</p>
+  </header>
+  <main class="container">
+    <div class="grid">
+      <div></div>
+      <div style="margin-top: 3rem;">
+        <article>
+          <header>
+            <h1>Acessar</h1>
+            <p>Entre na rede do futevôlei</p>
+          </header>
+          <form action="feed.html" method="get">
+            <label for="email">
+              E-mail
+              <input type="email" id="email" name="email" placeholder="atleta@futevolei.com" required>
+            </label>
+            <label for="senha">
+              Senha
+              <input type="password" id="senha" name="senha" placeholder="********" required>
+            </label>
+            <button type="submit" class="primary">Entrar na rede</button>
+          </form>
+          <footer style="display: flex; justify-content: space-between; margin-top: 1rem;">
+            <a href="cadastro.html">Criar nova conta</a>
+            <a href="#" style="text-decoration: none;">Esqueci a senha</a>
+          </footer>
+        </article>
+      </div>
+      <div></div>
+    </div>
+  </main>
+</body>
+
+</html>

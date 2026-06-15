@@ -1,0 +1,119 @@
+:root {
+  --pico-primary: #0077b6;
+  --pico-primary-background: #0077b6;
+  --pico-primary-hover: #023e8a;
+
+  --cor-areia: #f5e6c8;
+  --cor-mar: #caf0f8;
+  --cor-texto: #1f2937;
+}
+
+body {
+  font-family: "Barlow", sans-serif;
+}
+
+html,
+body {
+  min-height: 100vh;
+  background: linear-gradient(180deg,
+      var(--cor-mar) 0%,
+      #e0f7fa 30%,
+      var(--cor-areia) 100%);
+  color: var(--cor-texto);
+}
+
+.grid {
+  align-items: center;
+  min-height: 100vh;
+}
+
+article {
+  border-radius: 20px;
+  border: none;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  transition: 0.2s;
+}
+
+article:hover {
+  transform: translateY(-2px);
+}
+
+nav {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  padding: 1rem;
+  border-radius: 16px;
+  margin-top: 1rem;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, .08);
+}
+
+.logo-site {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #023e8a;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+.post {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 15px;
+}
+
+.foto-post {
+  border-radius: 50%;
+  border: 3px solid #0077b6;
+}
+
+textarea {
+  border-radius: 14px;
+}
+
+.nome-atleta {
+  color: #005f99;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.usuario-atleta {
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.comentarios-curtidas {
+  display: flex;
+  gap: 25px;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.comentarios-curtidas span {
+  padding: 6px 12px;
+  border-radius: 20px;
+  background: #f1f5f9;
+}
+
+button,
+[role="button"] {
+  border-radius: 999px;
+  font-weight: bold;
+}
+
+h1,
+h2 {
+  color: #023e8a;
+}
+
+main article {
+  margin-bottom: 1.5rem;
+}
+
+a {
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

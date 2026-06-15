@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feed • Futevôlei Social</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
+  <link rel="stylesheet" href="styles/styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="container" style="margin-bottom: 0;">
+    <nav>
+      <ul>
+        <li>
+          <strong class="logo-site">🏖️ Futevôlei Social</strong>
+        </li>
+      </ul>
+      <ul>
+        <li><a href="#">Início</a></li>
+        <li><a href="#">Buscar</a></li>
+        <li><a href="#">Perfil</a></li>
+        <li><a href="index.html" role="button" class="contrast">Sair</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <!-- seção Novo Post -->
+    <div class="card" style="margin-bottom: 2rem;">
+      <article>
+        <header>
+          <div style="display: flex; align-items: center; gap: 1rem;">
+            <img src="img/avatar.png" alt="avatar atleta" width="48" height="48" class="foto-post">
+            <div>
+              <strong class="nome-atleta">Ricardo "Rico"</strong><br>
+              <small class="usuario-atleta">@rico_fv</small>
+            </div>
+          </div>
+        </header>
+        <textarea placeholder="Compartilhe sua jogada, treino ou partida de futevôlei..." rows="3" style="width: 100%;"></textarea>
+        <button type="button" class="primary" style="margin-top: 0.8rem;">Publicar</button>
+      </article>
+    </div>
+
+    <!-- seção Posts -->
+    <hgroup>
+      <h2>Jogadas recentes</h2>
+    </hgroup>
+
+    <!-- post 1 -->
+    <article>
+      <div class="post">
+        <img src="img/avatar.png" alt="avatar" width="42" height="42" class="foto-post">
+        <div>
+          <strong class="nome-atleta">Ricardo "Rico"</strong><br>
+          <small class="usuario-atleta">@rico_fv · 2h</small>
+        </div>
+      </div>
+      <p>Hoje treinamos a virada de pé na areia. Melhor sensação! Alguém joga futevôlei na praia do Flamengo?</p>
+      <div class="comentarios-curtidas">
+        <span style="cursor: default;">❤️ 32</span>
+        <span style="cursor: default;">💬 9</span>
+      </div>
+    </article>
+
+    <!-- post 2 -->
+    <article>
+      <div class="post">
+        <img src="img/avatar.png" alt="avatar" width="42" height="42" class="foto-post">
+        <div>
+          <strong class="nome-atleta">Ricardo "Rico"</strong><br>
+          <small class="usuario-atleta">@rico_fv · 5h</small>
+        </div>
+      </div>
+      <p>Dica: fortalecer o core melhora o equilíbrio na rede. Quem quer um treino coletivo sábado?</p>
+      <div class="comentarios-curtidas">
+        <span style="cursor: default;">❤️ 57</span>
+        <span style="cursor: default;">💬 21</span>
+      </div>
+    </article>
+
+    <!-- post 3 -->
+    <article>
+      <div class="post">
+        <img src="img/avatar.png" alt="avatar" width="42" height="42" class="foto-post">
+        <div>
+          <strong class="nome-atleta">Ricardo "Rico"</strong><br>
+          <small class="usuario-atleta">@rico_fv · 1d</small>
+        </div>
+      </div>
+      <p>Campeonato de futevôlei na praia de Copacabana esse fim de semana. Quem comparece?</p>
+      <div class="comentarios-curtidas">
+        <span>❤️ 82</span>
+        <span>💬 34</span>
+      </div>
+    </article>
+  </main>
+</body>
+</html>
