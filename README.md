@@ -1,4 +1,4 @@
 # atividade-pratica-v
 
-Aluno: André Luis Ribeiro 
+Aluno: Luiz André Barbosa Ribeiro 
 Periodo: 1P 
